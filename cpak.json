@@ -4,7 +4,7 @@
   "name": "Go SDK",
   "description": "Go compiler and tools for cpak development environments.",
   "version": "1.27.1",
-  "image": "ghcr.io/containerpak/sdk-go@sha256:ba2e69e75f199ebb826da989026336cb270f2476e151302e0d88b6e3eeb6460d",
+  "image": "ghcr.io/containerpak/sdk-go@sha256:13129c39fcd0f19982eb88606db889ea2b4f1f737c6b289558b848f8ad93f447",
   "binaries": [
     "/usr/local/bin/go",
     "/usr/local/bin/gofmt"
